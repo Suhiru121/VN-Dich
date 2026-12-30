@@ -1,6 +1,4 @@
-Công cụ biên tập và đóng gói bản dịch Visual Novel cho Windows x64.
-
-[**Tải bản Windows mới nhất**](https://github.com/Suhiru121/VN-Dich/releases/latest) · [Báo lỗi](https://github.com/Suhiru121/VN-Dich/issues)
+[**Tải bản mới nhất**](https://github.com/Suhiru121/VN-Dich/releases/latest) · [Báo lỗi](https://github.com/Suhiru121/VN-Dich/issues)
 
 ## Cách sử dụng
 
