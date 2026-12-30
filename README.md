@@ -2,13 +2,7 @@ Công cụ biên tập và đóng gói bản dịch Visual Novel cho Windows x64
 
 [**Tải bản Windows mới nhất**](https://github.com/Suhiru121/VN-Dich/releases/latest) · [Báo lỗi](https://github.com/Suhiru121/VN-Dich/issues)
 
-## Cài đặt
-
-1. Trong mục **Assets** của cùng một bản phát hành, tải `VN-Dich-v1.0.0-Windows-x64.zip` và `checksums.txt`. Chọn gói Windows thay vì mục Source code.
-2. Mở PowerShell tại thư mục tải về và chạy `Get-FileHash .\VN-Dich-v1.0.0-Windows-x64.zip -Algorithm SHA256`. So sánh mã với dòng tương ứng trong `checksums.txt`. Nếu khác, dừng và tải lại.
-3. Giải nén toàn bộ ZIP vào thư mục riêng có quyền ghi, bên ngoài thư viện game. Giữ nguyên thư mục `dist` cạnh **VN Dịch.exe**. Mở **VN Dịch.exe**. Ứng dụng đã bao gồm các thành phần cần thiết.
-
-## Bắt đầu dịch
+## Cách sử dụng
 
 - Mở thư mục game hoặc chọn từ thư viện Steam. Ứng dụng hỗ trợ một số định dạng của Light.vn, Ren’Py, RPG Maker MV/MZ, TyranoScript, KiriKiri/KAG, NScripter và Unity. Khả năng đọc và xuất patch phụ thuộc vào định dạng, phiên bản và cách đóng gói từng game.
 - Trong **Biên tập**, lọc thoại hoặc **Nút bấm / UI**. Dùng Ctrl+S để lưu, Ctrl+Z để hoàn tác và biểu tượng đồng hồ để khôi phục bản dịch. Dùng **Từ điển** để thống nhất tên và thuật ngữ.
