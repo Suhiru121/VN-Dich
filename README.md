@@ -15,4 +15,4 @@ Trong **Cài đặt**, chọn **Kiểm tra cập nhật** hoặc bật **Tự ki
 
 ## Báo lỗi
 
-Khi tạo Issue, nêu phiên bản ứng dụng, engine, thao tác tái hiện và thông báo lỗi. Che thông tin cá nhân trên ảnh chụp. Không đăng khóa, cơ sở dữ liệu, tệp game hoặc nội dung riêng tư.
+Khi tạo Issue, nêu phiên bản ứng dụng, engine, thao tác tái hiện và thông báo lỗi. Che thông tin cá nhân trên ảnh chụp và nội dung riêng tư.
