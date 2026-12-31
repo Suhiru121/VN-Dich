@@ -18,7 +18,7 @@ Trong **Cài đặt**, chọn **Kiểm tra cập nhật** hoặc bật **Tự ki
 Windows 10/11 x64.
 Thư mục ứng dụng có quyền ghi.
 
-⚠️ Lưu ý
+## ⚠️ Lưu ý
 
 Khả năng tương thích phụ thuộc từng game.
 Nên sao lưu dữ liệu trước khi cài patch.
