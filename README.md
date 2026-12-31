@@ -13,6 +13,20 @@ Trong **Cài đặt**, chọn **Kiểm tra cập nhật** hoặc bật **Tự ki
 
 Đóng ứng dụng trước khi sao lưu `data`, `exports` và `.local`. Kiểm tra cả thư mục xuất trong Cài đặt, mặc định là Downloads. Khi cập nhật thủ công, giải nén gói đã xác minh vào vị trí riêng rồi chỉ thay **VN Dịch.exe** và **dist/VN Dịch**. Giữ nguyên các thư mục dữ liệu cá nhân.
 
+## Yêu cầu
+
+Windows 10/11 x64.
+Thư mục ứng dụng có quyền ghi.
+
+⚠️ Lưu ý
+
+Khả năng tương thích phụ thuộc từng game.
+Nên sao lưu dữ liệu trước khi cài patch.
+
+Báo lỗi
+
+Vui lòng gửi phản hồi tại mục Issues.
+
 ## Báo lỗi
 
 Khi tạo Issue, nêu phiên bản ứng dụng, engine, thao tác tái hiện và thông báo lỗi. Che thông tin cá nhân trên ảnh chụp và nội dung riêng tư.
